@@ -1,0 +1,5 @@
+# Install with: pip install --only-binary opencv-python -r requirements.txt
+# (avoids building OpenCV from source, which can take 20+ minutes)
+opencv-python>=4.8.0
+numpy>=1.24.0,<2
+scipy>=1.10.0
